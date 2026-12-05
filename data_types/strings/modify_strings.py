@@ -6,4 +6,4 @@ b = " Hello, World! "
 print(b.strip())  # Hello, World!
 print(b.replace("H", "J"))
 
-print(b.strip().lower().split(", "))  # ["hello", "world"]
+print(b.strip().lower().split(", "))  # ["hello", "world!"]
